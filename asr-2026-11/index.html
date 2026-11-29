@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Распознавание русской речи на Mac: 5 моделей на живых голосовых</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="GigaAM-v4, Podlodka-turbo, Parakeet-v3, GigaAM-Multilingual-v2 и Breeze-ASR-25 на одном Mac M2 Max: точность, скорость, память. Ноябрь 2026.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://liveexch.github.io/reports/asr-2026-11/">
+<meta property="og:title" content="Распознавание русской речи на Mac: 5 моделей на живых голосовых">
+<meta property="og:description" content="Голосовое на 7 минут: GigaAM-v4 — 2 с, Parakeet — 9 с, Podlodka — 13 с. Точность, скорость и память на M2 Max, ноябрь 2026.">
+<meta property="og:image" content="https://liveexch.github.io/reports/asr-2026-11/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#0b0c0f; --card:#16181d; --card2:#1d2026; --line:rgba(255,255,255,.08);
+  --text:#f3f1ed; --soft:#d0cdc7; --muted:#a3a19c; --dim:#807e79;
+  --best:#8ed1b4; --warm:#f0b27a; --bad:#e08a62;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;font-size:17px;line-height:1.55}
+main{max-width:860px;margin:0 auto;padding:28px 18px 64px}
+.kicker{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;font-weight:680;margin:10px 0 12px}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.01em;font-weight:650;margin:36px 0 12px}
+p{color:var(--soft);margin:10px 0}
+.lead{font-size:18px;color:var(--soft)}
+.dim{color:var(--dim);font-size:14px}
+.mut{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px}
+.card b{display:block;font-size:15px;color:var(--muted);font-weight:600;margin-bottom:6px}
+.card .big{font-size:24px;font-weight:680;letter-spacing:-.01em;color:var(--text)}
+.card .big.g{color:var(--best)} .card .big.w{color:var(--warm)}
+.card span{display:block;font-size:14.5px;color:var(--soft);margin-top:6px;line-height:1.45}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px -18px;padding:0 18px}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-size:12px;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);font-weight:600;vertical-align:bottom;white-space:normal;line-height:1.3}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+td:first-child{font-weight:600}
+td:first-child small{display:block;font-weight:400;color:var(--dim);font-size:13px}
+tr.pick td{background:rgba(142,209,180,.07)}
+.g{color:var(--best);font-weight:650} .w{color:var(--warm)} .r{color:var(--bad)}
+ul{margin:8px 0 8px 20px;color:var(--soft)} li{margin:6px 0}
+a{color:#9bb3f0;text-decoration:none} a:hover{text-decoration:underline}
+.verdict{background:var(--card2);border:1px solid var(--line);border-left:3px solid var(--best);border-radius:12px;padding:14px 16px;margin:16px 0}
+.verdict p{margin:4px 0}
+footer{margin-top:44px;padding-top:16px;border-top:1px solid var(--line)}
+@media (max-width:520px){html{font-size:16px}h1{font-size:25px}h2{font-size:19px}table{font-size:13.5px}.opt{display:none}th,td{padding:8px 5px}th{font-size:10.5px;letter-spacing:.02em}td:first-child small{font-size:11.5px}.tw{margin:12px 0;padding:0}}
+</style>
+</head>
+<body>
+<main>
+
+<div class="kicker">Замер · ноябрь 2026 · Apple M2 Max, 64 ГБ</div>
+<h1>Распознавание русской речи на Mac: 5 моделей на живых голосовых</h1>
+<p class="lead">Мы выбирали, чем расшифровывать голосовые у себя на Mac, без облака. Пять открытых моделей прошли одни и те же
+записи на одном компьютере, при обычной рабочей нагрузке. Записи — настоящие голосовые: русская речь вперемешку с английскими
+IT‑словами и названиями.</p>
+
+<div class="cards">
+  <div class="card"><b>Быстрее всех</b><div class="big g">GigaAM‑v4</div>
+    <span>Голосовое на 7 минут — за 2 секунды. Минимум в 4 раза быстрее остальных.</span></div>
+  <div class="card"><b>Точнее всех</b><div class="big">Podlodka‑turbo</div>
+    <span>Меньше всего ошибок, но то же голосовое — 13 секунд.</span></div>
+  <div class="card"><b>Что выбрали</b><div class="big w">GigaAM‑v4</div>
+    <span>Отстаёт от лучшей по точности меньше чем на 1 пункт, а ждать в разы меньше.</span></div>
+</div>
+
+<h2>Главная таблица</h2>
+<p class="mut">Ошибки — доля неверных слов (WER), меньше лучше. Время — сколько ждать текст голосового на 7 минут.
+Память — пик процесса во время работы.</p>
+<div class="tw"><table>
+<thead><tr><th>Модель</th><th>Ошибки, %<br>55 записей</th><th>Ошибки, %<br>10 длинных</th><th>Ждать 7&nbsp;мин, с</th><th>Пик памяти, ГБ</th></tr></thead>
+<tbody>
+<tr class="pick"><td>GigaAM‑v4<small>Сбер · MLX на GPU</small></td><td>5,4</td><td>3,4</td><td class="g">2,2</td><td>3,6</td></tr>
+<tr><td>Podlodka‑turbo<small>Whisper‑turbo, дообучен на русском · Metal</small></td><td class="g">4,5</td><td class="g">3,1</td><td>12,7</td><td>3,2</td></tr>
+<tr><td>Parakeet‑v3<small>NVIDIA · Metal · стоит у нас сейчас</small></td><td>5,5</td><td class="r">5,3</td><td>9,3</td><td class="g">2,9</td></tr>
+<tr><td>Multilingual‑v2<small>GigaAM, Сбер, 21 язык · PyTorch MPS</small></td><td>5,4</td><td>3,3</td><td>17,4</td><td class="r">7,7</td></tr>
+<tr><td>Breeze‑ASR‑25<small>MediaTek, на базе Whisper · Metal</small></td><td class="r">6,2</td><td>5,2</td><td class="r">26,8</td><td>4,7</td></tr>
+</tbody></table></div>
+<p class="dim">По всем словам обоих наборов (≈ 13 200 слов): Podlodka 3,9 %, GigaAM‑v4 4,6 %, Parakeet 5,4 %.</p>
+
+<h2>Сколько ждать текст</h2>
+<p class="mut">Секунды от отправки записи до готового текста. Медиана трёх серий по 50 записей (74 минуты звука), модели в каждой серии шли в разном порядке.</p>
+<div class="tw"><table>
+<thead><tr><th>Модель</th><th>Запись 10&nbsp;с</th><th>Запись 1&nbsp;мин</th><th>Запись 7&nbsp;мин</th><th class="opt">На минуту голоса</th></tr></thead>
+<tbody>
+<tr class="pick"><td>GigaAM‑v4</td><td class="g">0,2</td><td class="g">0,4</td><td class="g">2,2</td><td class="opt g">0,3–0,6</td></tr>
+<tr><td>Parakeet‑v3</td><td>0,4</td><td>1,5</td><td>9,3</td><td class="opt">1,3–1,8</td></tr>
+<tr><td>Podlodka‑turbo</td><td>0,5</td><td>2,0</td><td>12,7</td><td class="opt">1,6–2,7</td></tr>
+<tr><td>Multilingual‑v2</td><td>0,1</td><td>2,2</td><td>17,4</td><td class="opt">1,8–2,3</td></tr>
+<tr><td>Breeze‑ASR‑25</td><td>0,9</td><td>4,0</td><td>26,8</td><td class="opt">3,2–5,0</td></tr>
+</tbody></table></div>
+<p class="dim">Mac в это время держал в памяти две большие языковые модели (≈ 43 ГБ) и делал другую работу, поэтому цифры осторожные:
+в тихий день Parakeet давал 0,5 с на минуту голоса. Холодный первый запрос штрафа почти не даёт ни у кого, кроме Multilingual‑v2 (загрузка 10–14 с).</p>
+
+<h2>Память</h2>
+<div class="tw"><table>
+<thead><tr><th>Модель</th><th>В покое, ГБ</th><th>Пик в работе, ГБ</th></tr></thead>
+<tbody>
+<tr class="pick"><td>GigaAM‑v4</td><td class="g">1,2</td><td>3,3–3,6</td></tr>
+<tr><td>Parakeet‑v3</td><td>1,4</td><td class="g">2,6–2,9</td></tr>
+<tr><td>Podlodka‑turbo</td><td>1,8</td><td>3,1–3,2</td></tr>
+<tr><td>Breeze‑ASR‑25</td><td>3,5</td><td>4,0–4,7</td></tr>
+<tr><td>Multilingual‑v2</td><td>3,8</td><td class="r">6,6–7,7</td></tr>
+</tbody></table></div>
+<p class="dim">В главной таблице — наибольший пик из трёх серий. Пик — «Physical footprint (peak)» по vmmap, вместе с буферами GPU. Три лидера по пику одного порядка, так что выбор между ними память не решает.</p>
+
+<div class="verdict">
+<p><b>Итог.</b> Выбрали GigaAM‑v4 на MLX. Голосовое на 7 минут — 2 секунды вместо 9–10, ошибок на длинных записях меньше, чем у прежней Parakeet
+(3,4 % против 5,3 %), а от самой точной Podlodka отставание в пределах 1 пункта. После встраивания в службу проверили ещё раз:
+те же 5,4 % и 3,35 %, запись на 12 минут — 3,9 с.</p>
+<p class="mut">Запасной вариант — Podlodka: точнее на коротких, проверенная реализация Whisper, но ждать в 5–6 раз дольше.</p>
+</div>
+
+<h2>Как считали ошибки</h2>
+<ul>
+<li><b>55 записей</b> (≈ 84 минуты, в основном короткие голосовые). Эталон — согласие нескольких разных моделей плюс вычитка спорных мест.
+Чтобы модель не оценивала сама себя, для каждой эталон собран без её «родни» (leave‑one‑family‑out).</li>
+<li><b>10 длинных записей</b> от 3 минут и длиннее (51 минута, 5 212 слов). Текст сводила сильная LLM по смыслу и словарю названий,
+а 22 трудных места человек проверил на слух.</li>
+<li><b>WER</b> — замены, пропуски и вставки слов к числу слов эталона; регистр и пунктуация не считаются.
+Разницу проверяли бутстрепом (95 %): если интервал накрывает ноль, разница в пределах шума.
+Так, GigaAM‑v4 и Podlodka на длинных записях статистически не различаются.</li>
+<li>Все модели прошли один путь: WAV 16 кГц моно → окна до 28 секунд по паузам → пропуск тишины → расчёт → склейка.
+Ни у одной не было пустых ответов и зацикливаний.</li>
+</ul>
+
+<h2>Оговорки</h2>
+<ul>
+<li>GigaAM‑v4 на MLX — неофициальный порт одного автора (MIT). Официальный пакет Сбера на PyTorch MPS работает, но скорость у него скачет.
+Через ONNX Runtime с CoreML модель не запустилась.</li>
+<li>Сбер заявляет «вдвое меньше ошибок», чем у Whisper. На этой речи с английскими IT‑словами такого отрыва нет:
+названия, которых модель не знает, путают все пять.</li>
+<li>Эталон собран не стенограммистом: модели, чьи ответы ближе к итоговому тексту, получают небольшую фору.</li>
+<li>Записи одного человека. Для другого голоса, микрофона и тематики порядок может отличаться.</li>
+</ul>
+
+<h2>Модели</h2>
+<ul>
+<li><a href="https://huggingface.co/ai-sage/GigaAM-v4">ai-sage/GigaAM-v4</a> · порт на MLX — <a href="https://huggingface.co/zvasil/GigaAM-v4-e2e-rnnt-mlx">zvasil/GigaAM-v4-e2e-rnnt-mlx</a></li>
+<li><a href="https://huggingface.co/bond005/whisper-podlodka-turbo">bond005/whisper-podlodka-turbo</a></li>
+<li><a href="https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3">nvidia/parakeet-tdt-0.6b-v3</a></li>
+<li><a href="https://huggingface.co/ai-sage/GigaAM-Multilingual-v2">ai-sage/GigaAM-Multilingual-v2</a></li>
+<li><a href="https://huggingface.co/MediaTek-Research/Breeze-ASR-25">MediaTek-Research/Breeze-ASR-25</a></li>
+</ul>
+
+<footer><p class="dim">Замер 28–29 ноября 2026 · Apple M2 Max, 64 ГБ, macOS · звук и тексты записей не публикуются.
+<a href="../">Другие открытые отчёты</a></p></footer>
+
+</main>
+</body>
+</html>
